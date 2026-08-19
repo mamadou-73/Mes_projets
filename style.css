@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(233, 227, 218);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+header{
+    background-color: rgb(233, 227, 218);
+    padding: 0 5px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    padding-right: 80px;
+    width: 100%;
+}
+header nav{
+    display: flex;
+    align-items: center;
+    gap:100px;
+}
+header nav a{
+    text-align: center;
+    color: blue;
+    text-decoration: none;
+    transition:0.1s;
+}
+header nav a:hover{
+    color: rgb(20, 20, 19);
+    cursor: pointer;
+}
+main{
+    padding: 1rem 1rem;
+    background-color: white;
+    width: 100%;
+}
+h1{
+    text-align: center;
+    font-weight: 500;
+    font-size: 40px;
+    color: rgb(59, 59, 59);
+    animation: spin 0.9s linear;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.ab{
+    text-align: center;
+}
+.ab a{
+    color: blue;
+    text-decoration: none;
+    font-size: 15px;
+}
+footer{
+    background-color:  rgb(233, 227, 218);
+    height: 50px;
+    margin-bottom: 0;
+    padding: 0 1rem;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    position: sticky;
+    bottom: 0;
+}
+footer a{
+    text-decoration: none;
+    color: blue;
+}
+@media screen and (max-width:768px){
+  body{
+    background-color: rgb(233, 227, 218);
+  }
+  header{
+    display:inline-flex;
+    gap: 7rem;
+    }
+  header img{
+    max-width: 25vw;
+    max-height: 8vh;
+
+  }
+  header nav{
+    gap: 1rem;
+    display: flex;
+  }
+  header nav a{
+    flex-direction: column;
+    font-size: 0.50rem;
+  }
+  h1{
+   font-size: 1rem;
+   padding-bottom: 3rem;
+  } 
+} 
+/* @media (max-width: 600px) {
+  main{
+    display: none; 
+  }
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+  main{
+    font-size: 18px;
+  }
+}
+@media (min-width: 1025px) {
+  main{
+    display: block;
+  }
+} */
